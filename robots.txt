@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ryuniss.github.io/macstay/sitemap.xml
+Sitemap: https://ryuniss.github.io/sitemap.xml
