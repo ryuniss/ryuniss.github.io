@@ -57,14 +57,14 @@
               "name": "아이맥 21.5인치 Full HD (2017) 단기·전시 대여",
               "price": "23000",
               "priceCurrency": "KRW",
-              "description": "전시·안내·사무·촬영 소품용 아이맥 단기 대여 (1일 23,000원, 최소 3일 69,000원 / 7일 99,000원)"
+              "description": "졸업전시회·팝업스토어·촬영 소품 아이맥 렌탈 및 단기 사무용 대여 (1일 23,000원, 최소 3일 69,000원 / 7일 99,000원, 서울 관악구 방문 수령 무료)"
             },
             {
               "@type": "Offer",
-              "name": "아이맥 21.5인치 4K Retina (2017) 전시·촬영 렌트",
+              "name": "아이맥 21.5인치 4K Retina 대여 (전시·촬영 렌트)",
               "price": "29700",
               "priceCurrency": "KRW",
-              "description": "고화질 전시 영상·팝업·디자인 작업용 아이맥 3일·7일 대여 (1일 29,700원, 최소 3일 89,000원 / 7일 129,000원)"
+              "description": "아이맥 21.5인치 4K Retina 대여 — 고화질 졸업전시회·팝업스토어·촬영 소품·디자인 작업용 3일·7일 단기 대여 (1일 29,700원, 최소 3일 89,000원 / 7일 129,000원, 서울 관악구 방문 수령)"
             }
           ]
         }
@@ -129,7 +129,7 @@
           <div class="shop-intro__text">
             <h1 class="shop-intro__title">아이맥 대여</h1>
             <p class="shop-intro__sub">
-              전시·팝업·촬영·단기 대여 · 최소 3일·7일·월간 · 서울 관악구 방문수령 무료 · 다마스 퀵
+              졸업전시회·팝업스토어·촬영 소품 아이맥 렌탈 · 최소 3일·7일·월간 · 서울 관악구 방문 수령 무료 · 다마스 퀵
             </p>
           </div>
           <div class="shop-intro__status" id="intro-stock-summary">
@@ -163,9 +163,98 @@
           </label>
         </div>
 
-        <!-- 4열(모바일 2열) 쇼핑몰 상품 그리드 -->
+        <!-- 4열(모바일 2열) 쇼핑몰 상품 그리드 (검색 크롤러용 10종 정적 프리렌더링) -->
         <div class="product-grid" id="product-grid">
-          <!-- JS에서 10종 카드 렌더링 -->
+          <article class="product-card" data-open-product="imac-21-4k-2017" role="button" tabindex="0" aria-label="아이맥 21.5&quot; 4K Retina (2017) 상세 보기">
+            <div class="product-card__thumb">
+              <span class="product-card__status product-card__status--available">대여가능 · 3대</span>
+              <img src="assets/images/imac-21-4k.png" alt="아이맥 21.5인치 4K Retina 대여 - 전시·팝업·촬영용" class="product-card__img" loading="lazy" />
+            </div>
+            <h3 class="product-card__name">아이맥 21.5" 4K Retina (2017)</h3>
+            <p class="product-card__spec">i5 3.0GHz · 16GB · 256GB SSD</p>
+            <p class="product-card__price">29,700원<span>/ 1일</span><span class="product-card__min-days">· 최소 3일</span></p>
+          </article>
+          <article class="product-card" data-open-product="imac-21-fhd-2017" role="button" tabindex="0" aria-label="아이맥 21.5&quot; Full HD (2017) 상세 보기">
+            <div class="product-card__thumb">
+              <span class="product-card__status product-card__status--available">대여가능 · 2대</span>
+              <img src="assets/images/imac-21-fhd.png" alt="아이맥 21.5인치 Full HD 단기 대여 - 졸업전시회·촬영 소품용" class="product-card__img" loading="lazy" />
+            </div>
+            <h3 class="product-card__name">아이맥 21.5" Full HD (2017)</h3>
+            <p class="product-card__spec">i5 2.3GHz · 8GB · 256GB SSD</p>
+            <p class="product-card__price">23,000원<span>/ 1일</span><span class="product-card__min-days">· 최소 3일</span></p>
+          </article>
+          <article class="product-card product-card--unavailable" data-open-product="imac-24-m1-silver" role="button" tabindex="0" aria-label="아이맥 24&quot; M1 (실버) 상세 보기">
+            <div class="product-card__thumb">
+              <span class="product-card__status product-card__status--unavailable">대여중</span>
+              <img src="assets/images/imac-24-m.png" alt="아이맥 24인치 M1 (실버) 렌탈" class="product-card__img" loading="lazy" />
+            </div>
+            <h3 class="product-card__name">아이맥 24" M1 (실버)</h3>
+            <p class="product-card__spec">Apple M1 · 8GB · 256GB SSD</p>
+            <p class="product-card__price">53,000원<span>/ 1일</span><span class="product-card__min-days">· 최소 3일</span></p>
+          </article>
+          <article class="product-card product-card--unavailable" data-open-product="imac-24-m3-blue" role="button" tabindex="0" aria-label="아이맥 24&quot; M3 (블루) 상세 보기">
+            <div class="product-card__thumb">
+              <span class="product-card__status product-card__status--unavailable">대여중</span>
+              <img src="assets/images/imac-24-m.png" alt="아이맥 24인치 M3 (블루) 렌탈" class="product-card__img" loading="lazy" />
+            </div>
+            <h3 class="product-card__name">아이맥 24" M3 (블루)</h3>
+            <p class="product-card__spec">Apple M3 · 16GB · 512GB SSD</p>
+            <p class="product-card__price">63,000원<span>/ 1일</span><span class="product-card__min-days">· 최소 3일</span></p>
+          </article>
+          <article class="product-card product-card--unavailable" data-open-product="imac-24-m4-silver" role="button" tabindex="0" aria-label="아이맥 24&quot; M4 (실버) 상세 보기">
+            <div class="product-card__thumb">
+              <span class="product-card__status product-card__status--unavailable">예약마감</span>
+              <img src="assets/images/imac-24-m.png" alt="아이맥 24인치 M4 (실버) 렌탈" class="product-card__img" loading="lazy" />
+            </div>
+            <h3 class="product-card__name">아이맥 24" M4 (실버)</h3>
+            <p class="product-card__spec">Apple M4 · 16GB · 512GB SSD</p>
+            <p class="product-card__price">73,000원<span>/ 1일</span><span class="product-card__min-days">· 최소 3일</span></p>
+          </article>
+          <article class="product-card product-card--unavailable" data-open-product="imac-27-5k-2019" role="button" tabindex="0" aria-label="아이맥 27&quot; 5K Retina (2019) 상세 보기">
+            <div class="product-card__thumb">
+              <span class="product-card__status product-card__status--unavailable">대여중</span>
+              <img src="assets/images/imac-27-5k.png" alt="아이맥 27인치 5K Retina (2019) 전시 대여" class="product-card__img" loading="lazy" />
+            </div>
+            <h3 class="product-card__name">아이맥 27" 5K Retina (2019)</h3>
+            <p class="product-card__spec">i5 6코어 · 16GB · 512GB SSD</p>
+            <p class="product-card__price">56,300원<span>/ 1일</span><span class="product-card__min-days">· 최소 3일</span></p>
+          </article>
+          <article class="product-card product-card--unavailable" data-open-product="imac-27-5k-2020" role="button" tabindex="0" aria-label="아이맥 27&quot; 5K Retina (2020) 상세 보기">
+            <div class="product-card__thumb">
+              <span class="product-card__status product-card__status--unavailable">대여중</span>
+              <img src="assets/images/imac-27-5k.png" alt="아이맥 27인치 5K Retina (2020) 대여" class="product-card__img" loading="lazy" />
+            </div>
+            <h3 class="product-card__name">아이맥 27" 5K Retina (2020)</h3>
+            <p class="product-card__spec">i7 8코어 · 32GB · 1TB SSD</p>
+            <p class="product-card__price">69,700원<span>/ 1일</span><span class="product-card__min-days">· 최소 3일</span></p>
+          </article>
+          <article class="product-card product-card--unavailable" data-open-product="imac-pro-27" role="button" tabindex="0" aria-label="아이맥 프로 27&quot; 5K 상세 보기">
+            <div class="product-card__thumb">
+              <span class="product-card__status product-card__status--unavailable">예약마감</span>
+              <img src="assets/images/imac-pro.png" alt="아이맥 프로 27인치 5K 렌탈" class="product-card__img" loading="lazy" />
+            </div>
+            <h3 class="product-card__name">아이맥 프로 27" 5K</h3>
+            <p class="product-card__spec">스페이스 그레이 · Xeon W · 32GB</p>
+            <p class="product-card__price">83,000원<span>/ 1일</span><span class="product-card__min-days">· 최소 3일</span></p>
+          </article>
+          <article class="product-card product-card--unavailable" data-open-product="imac-21-4k-2019" role="button" tabindex="0" aria-label="아이맥 21.5&quot; 4K Retina (2019) 상세 보기">
+            <div class="product-card__thumb">
+              <span class="product-card__status product-card__status--unavailable">대여중</span>
+              <img src="assets/images/imac-21-4k.png" alt="아이맥 21.5인치 4K Retina (2019) 대여" class="product-card__img" loading="lazy" />
+            </div>
+            <h3 class="product-card__name">아이맥 21.5" 4K Retina (2019)</h3>
+            <p class="product-card__spec">i5 6코어 · 16GB · 512GB SSD</p>
+            <p class="product-card__price">43,000원<span>/ 1일</span><span class="product-card__min-days">· 최소 3일</span></p>
+          </article>
+          <article class="product-card product-card--unavailable" data-open-product="imac-24-m1-color" role="button" tabindex="0" aria-label="아이맥 24&quot; M1 스튜디오 에디션 상세 보기">
+            <div class="product-card__thumb">
+              <span class="product-card__status product-card__status--unavailable">대여중</span>
+              <img src="assets/images/imac-24-m.png" alt="아이맥 24인치 M1 촬영 소품용 대여" class="product-card__img" loading="lazy" />
+            </div>
+            <h3 class="product-card__name">아이맥 24" M1 스튜디오 에디션</h3>
+            <p class="product-card__spec">Apple M1 · 8GB · 256GB SSD</p>
+            <p class="product-card__price">56,300원<span>/ 1일</span><span class="product-card__min-days">· 최소 3일</span></p>
+          </article>
         </div>
       </div>
     </section>
@@ -349,9 +438,15 @@
         <span id="footer-hours">매일 09:00 ~ 21:00</span>
       </div>
 
-      <p class="footer__copy" id="footer-vat"></p>
+      <p class="footer__copy" id="footer-vat">1대 대여 기준 요금이며, 퀵·택배비 및 세금계산서 발행 시 부가세는 별도입니다.</p>
     </div>
   </footer>
+
+  <noscript>
+    <div class="container" style="padding: 16px 0; font-size: 14px; color: #555;">
+      MACSTAY 아이맥 단기·전시·촬영 대여 문의: 전화 010-3046-6310 / 이메일 kwonjungryun@gmail.com (서울 관악구 방문 수령 무료, 수도권 다마스 차량 퀵)
+    </div>
+  </noscript>
 
   <!-- 상품 상세 / 대여중 대체 추천 모달 -->
   <div class="modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
